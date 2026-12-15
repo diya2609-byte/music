@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480">
+  <defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#171033"/><stop offset=".57" stop-color="#74265f"/><stop offset="1" stop-color="#ff835b"/></linearGradient><linearGradient id="water" x2="0" y2="1"><stop stop-color="#a43d77"/><stop offset="1" stop-color="#211436"/></linearGradient></defs>
+  <rect width="480" height="480" fill="url(#sky)"/>
+  <circle cx="338" cy="157" r="76" fill="#ffa987" opacity=".82"/>
+  <path d="M0 247h48v-53h46v31h34v-87h59v61h34v-39h55v53h47v-83h58v59h45v-30h42v321H0Z" fill="#211332"/>
+  <path d="M0 325h480v155H0Z" fill="url(#water)"/>
+  <g fill="#ffc177"><path d="M66 221h6v11h-6zM78 221h6v11h-6zM157 171h6v12h-6zM172 171h6v12h-6zM227 220h6v11h-6zM281 210h6v12h-6zM349 202h6v12h-6zM363 202h6v12h-6zM429 230h6v10h-6z"/></g>
+  <path d="M58 352h65m40 20h92m47-15h90M29 411h98m124 14h67m49-29h87M82 457h61m176-5h91" stroke="#ffa5aa" stroke-opacity=".56" stroke-width="3"/>
+  <text x="28" y="52" fill="#fff1f4" font-family="sans-serif" font-size="12" letter-spacing="4">CITY / AFTER DARK</text>
+</svg>

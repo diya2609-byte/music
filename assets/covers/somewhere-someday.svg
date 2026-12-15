@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480">
+  <defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#14102f"/><stop offset=".45" stop-color="#57275f"/><stop offset="1" stop-color="#f97b69"/></linearGradient><linearGradient id="sun" x2="0" y2="1"><stop stop-color="#fff0bd"/><stop offset="1" stop-color="#ff8291"/></linearGradient></defs>
+  <rect width="480" height="480" fill="url(#sky)"/>
+  <circle cx="238" cy="192" r="91" fill="url(#sun)"/>
+  <path d="M154 193h168M160 214h156M170 235h137M184 256h108" stroke="#a54074" stroke-width="8"/>
+  <path d="M0 308 89 240l77 47 74-82 85 81 63-50 92 70v174H0Z" fill="#211535"/>
+  <path d="m238 289-82 191m82-191 0 191m0-191 87 191M0 348h480M0 382h480M0 420h480M0 460h480" stroke="#ff9caf" stroke-opacity=".48" stroke-width="2"/>
+  <path d="M33 115h50m15 0h8m287 42h45m-390 40h29" stroke="#ffe0bd" stroke-opacity=".5" stroke-width="2"/>
+  <text x="28" y="52" fill="#fff1f4" font-family="sans-serif" font-size="12" letter-spacing="3">SOMEWHERE / SOMEDAY</text>
+</svg>

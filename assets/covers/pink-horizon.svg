@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480">
+  <defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#160f35"/><stop offset=".47" stop-color="#75329c"/><stop offset="1" stop-color="#ff735f"/></linearGradient><radialGradient id="sun"><stop stop-color="#fff5be"/><stop offset=".62" stop-color="#ffab70"/><stop offset="1" stop-color="#ff5c9a"/></radialGradient></defs>
+  <rect width="480" height="480" fill="url(#bg)"/>
+  <circle cx="240" cy="205" r="122" fill="url(#sun)" opacity=".94"/>
+  <path d="M120 203h240M127 226h226M140 250h200M157 275h166M184 300h112" stroke="#a53982" stroke-width="8" opacity=".8"/>
+  <path d="m0 330 96-47 67 31 77-69 83 63 77-32 80 37v167H0Z" fill="#241437"/>
+  <path d="M240 315 0 480h480Z" fill="#3b1a53" opacity=".8"/>
+  <path d="M240 316 21 480m219-164L111 480m129-164L202 480m38-164 44 164m-44-164 128 164m-128-164 205 164" stroke="#ff9aa8" stroke-opacity=".55" stroke-width="2"/>
+  <path d="M0 355h480M0 388h480M0 425h480M0 461h480" stroke="#ff98ad" stroke-opacity=".45" stroke-width="2"/>
+  <text x="28" y="53" fill="#fff1f4" font-family="sans-serif" font-size="12" letter-spacing="4">PINK HORIZON</text>
+</svg>

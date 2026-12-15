@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#25113e"/><stop offset=".54" stop-color="#d94b76"/><stop offset="1" stop-color="#ffad70"/></linearGradient>
+    <linearGradient id="sun" x2="0" y2="1"><stop stop-color="#ffe4a0"/><stop offset="1" stop-color="#ff6d86"/></linearGradient>
+    <linearGradient id="ground" x2="0" y2="1"><stop stop-color="#78305f"/><stop offset="1" stop-color="#150f2d"/></linearGradient>
+  </defs>
+  <rect width="480" height="480" fill="url(#sky)"/>
+  <circle cx="246" cy="201" r="116" fill="url(#sun)" opacity=".96"/>
+  <path d="M120 210h252M132 233h228M149 254h197M170 275h155M196 296h102" stroke="#a83c70" stroke-width="9"/>
+  <path d="M0 315 118 251l71 42 71-71 108 88 60-47 52 38v179H0Z" fill="#28133f" opacity=".8"/>
+  <path d="M0 358 111 307l72 32 68-52 90 61 78-54 61 30v156H0Z" fill="url(#ground)"/>
+  <path d="M0 397h480M0 426h480M0 456h480M82 480l126-147m36 147 5-147m115 147-111-147m-208 147 199-147m250 147L271 333" stroke="#ff7d9a" stroke-opacity=".44" stroke-width="2"/>
+  <text x="26" y="52" fill="#fff1f4" font-family="sans-serif" font-size="12" letter-spacing="4">AFTERGLOW • 001</text>
+</svg>
